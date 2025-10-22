@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e07f9faf117687489e171c572d087d7, type: 3}
+  m_Name: WeaponDatas
+  m_EditorClassIdentifier: 
+  WeaponDataSet:
+  - WeaponType: 1
+    AngleThreshold: 30
+    LengthThreshold: 1.4
+    Sprite: {fileID: 21300000, guid: d255843730da39a40a67eed93b15b455, type: 3}
+  - WeaponType: 2
+    AngleThreshold: 10
+    LengthThreshold: 0.8
+    Sprite: {fileID: 21300000, guid: ea9ae16f2f148c04888498e6d1632122, type: 3}

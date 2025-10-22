@@ -1,0 +1,24 @@
+{ "TextDataBases" : [
+
+  {
+		"Type": "Weapon", 
+		"SubType": "Text", 
+		"TextEventType": "Axe", 
+		"Index": "", 
+		"FindKey": "Weapon_Text_Axe", 
+		"Name": "斧", 
+		"Description": "短いスワイプで切れるが、正確さが求められる", 
+		"Memo": ""
+  },
+
+  {
+		"Type": "Weapon", 
+		"SubType": "Text", 
+		"TextEventType": "Saw", 
+		"Index": "", 
+		"FindKey": "Weapon_Text_Saw", 
+		"Name": "ノコギリ", 
+		"Description": "正確性は問われないが長いスワイプでないと切れない", 
+		"Memo": ""
+  }
+]}
